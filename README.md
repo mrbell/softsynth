@@ -56,7 +56,7 @@ what keeps Python fast and is also how a live audio callback asks for samples
 ## Roadmap
 
 - [x] Sine oscillator, offline render + real-time stream
-- [ ] Saw / square / triangle (and band-limiting to fight aliasing)
+- [x] Saw / square / triangle (and band-limiting to fight aliasing)
 - [ ] ADSR amplitude envelope
 - [ ] Filters (one-pole low-pass, then a resonant ladder filter)
 - [ ] LFOs / modulation
