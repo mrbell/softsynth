@@ -9,6 +9,8 @@ from .core import SAMPLE_RATE, UnitGenerator
 from .oscillators import SineOscillator
 from .oscillators import SquareOscillator, SawtoothOscillator, TriangleOscillator
 from .oscillators import AdditiveOscillator, NoiseOscillator
+from .envelope import EnvelopeGenerator
+from .nodes import VCA
 from .audio import render, play, save_wav, stream
 
 __all__ = [
@@ -20,6 +22,8 @@ __all__ = [
     "SawtoothOscillator",
     "TriangleOscillator",
     "AdditiveOscillator",
+    "EnvelopeGenerator",
+    "VCA",
     "render",
     "play",
     "save_wav",
